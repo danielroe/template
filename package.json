@@ -5,12 +5,12 @@
   "devEngines": {
     "runtime": {
       "name": "node",
-      "version": "26.13.1",
+      "version": "26.14.0",
       "onFail": "download"
     },
     "packageManager": {
       "name": "pnpm",
-      "version": "12.23.0",
+      "version": "12.26.0",
       "onFail": "download"
     }
   },
@@ -69,7 +69,7 @@
     "pkg-pr-new": "0.0.95",
     "publint": "0.3.25",
     "simple-git-hooks": "2.14.0",
-    "tsdown": "0.23.7",
+    "tsdown": "0.23.8",
     "typescript": "6.0.3",
     "vitest": "5.1.2"
   },
